@@ -1,0 +1,1 @@
+App installation token closure test for #44
