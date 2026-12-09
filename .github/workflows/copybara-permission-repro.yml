@@ -1,0 +1,7 @@
+name: Copybara permission repro
+on: workflow_dispatch
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo permission-test
